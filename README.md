@@ -58,6 +58,10 @@ To move a book, open it, tap **Edit or move**, and choose another shelf.
 - Rereads are logged separately and each one counts.
 - Books you gave away stay in the log. Deleting a book also deletes its dates.
 
+## If a book goes missing
+
+Search for its title. Search covers every book, including wanted ones and ones you gave away. If it isn't found, it was deleted. Open **Settings**, choose **Load backup**, and pick a backup that has it. The app lists any deleted books it finds there and asks whether to bring them back.
+
 ## Spines
 
 The spines drawn in the app use colors and thicknesses read from photos of the real shelves. New books get an automatic color, and a thickness based on the page count when the lookup has one. To change either, open the book, tap **Edit or move**, and look under **More details**.
